@@ -33,4 +33,4 @@ Export 'rish' and 'rish_shizuku.dex' from Shizuku. Copy both, not symlink, from 
 - https://android.googlesource.com/platform/packages/modules/Wifi/+/refs/heads/android14-release/service/java/com/android/server/wifi/WifiShellCommand.java
 - https://android.googlesource.com/platform/packages/modules/Wifi/+/refs/heads/main/framework/java/android/net/wifi/util/ScanResultUtil.java
 - https://developer.android.com/develop/connectivity/wifi/wifi-scan
-- https://github.com/isomorphisms/ick/blob/main/docs/android-release-gate.md
+- https://github.com/isomorphisms/ick/blob/ick/docs/android-release-gate.md
